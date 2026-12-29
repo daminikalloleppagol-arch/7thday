@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            color: blueviolet;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading" class="demo">BCA C Secttion</h1>
+    <button onclick="Basavaraj()">Click me</button>
+    <script>
+        function Basavaraj(){
+           let element= document.getElementById("heading");
+           if(element.classList.contain("demo")){
+           alert("Colours applid")
+           }
+           else{
+            alert("No colors")
+           }
+        }
+
+
+    </script>
+</body>
+</html>

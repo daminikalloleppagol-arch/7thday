@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form id="myform">
+        <label>Name</label> <br>
+         <input type="text"id="name" placeholder="Enter Your Name"> <br></br>
+ <label>Email</label> <br>
+<input type="text"id="email"placeholder="Enter Your Email"> <br></br>
+<label>Phone</label><br>
+<input type="text"id="phone"placeholdr="Enter Your Phone"> <br></br>
+</label><label>Semester</label><br>
+<input type="text"id="semester"placeholdr="Enter Your semester"> <br></br>
+</label><label>Address</label><br>
+<input type="text"id="address"placeholdr="Enter Your address"> <br></br>
+</label><label>College Name</label><br>
+<input type="text"id="college name"placeholdr="Enter Your college name"><br></br>
+<button type="submit">Register</button>
+    </form>
+    <p id="error"style="color:pink;"></p>
+    <p id="success"style="color: green;"></p>
+    <script>
+        document.getElementById("myform").addEventListener("submit",function(event){
+           let Name=document.getElementById("name").value 
+           let email=document.getElementById("email").value 
+            let phone=document.getElementById("phone").value 
+            
+             
+            let error=document.getElementById("error").value 
+            let success=document.getElementById("success").value 
+
+            error.textContent=""
+            success.textContent=""
+
+            if(Name===""){
+                error.textContent="Enter  Valid Name"
+            }
+
+            else if(!email.includes("@")|| !email.includes(".")){
+                error.textContent="Enter valid Valid"
+            }
+
+            else {
+                success.textContent="successfully submited"
+
+            }
+        })
+
+    </script>
+</body>
+</html>
